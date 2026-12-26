@@ -2,326 +2,189 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <title>صدای دانش‌آموزان | درخواست امتحانات مجازی</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صدای دانش‌آموزان ایران</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: #090909;
-      color: #f5f5f5;
-      font-family: 'Vazirmatn', sans-serif;
-      line-height: 2;
-    }
-
-    .container {
-      width: min(1050px, 90%);
-      margin: auto;
-    }
-
-    header {
-      padding: 22px 0;
-      border-bottom: 1px solid #252525;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 15px;
-    }
-
-    .logo {
-      font-size: 19px;
-      font-weight: 900;
-    }
-
-    .logo span { color: #e32636; }
-
-    .nav-label {
-      color: #aaa;
-      font-size: 12px;
-    }
-
-    .hero {
-      min-height: 570px;
-      display: flex;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-      padding: 85px 0;
-      background:
-        radial-gradient(ellipse at center, #481016 0%, #17090b 40%, #090909 75%);
-    }
-
-    .tag {
-      display: inline-block;
-      color: #ff6571;
-      border: 1px solid #70202a;
-      background: #240b0e;
-      padding: 5px 16px;
-      border-radius: 30px;
-      font-size: 12px;
-      margin-bottom: 25px;
-    }
-
-    h1 {
-      font-size: clamp(32px, 7vw, 65px);
-      line-height: 1.5;
-      font-weight: 900;
-      margin-bottom: 20px;
-    }
-
-    h1 span { color: #e32636; }
-
-    .hero p {
-      max-width: 650px;
-      margin: auto;
-      color: #c2c2c2;
-      font-size: 15px;
-    }
-
-    .buttons {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 35px;
-    }
-
-    .btn {
-      padding: 11px 25px;
-      border-radius: 7px;
-      text-decoration: none;
-      font-family: inherit;
-      font-size: 13px;
-      cursor: pointer;
-      border: none;
-      transition: .2s;
-    }
-
-    .primary {
-      background: #d92335;
-      color: white;
-    }
-
-    .primary:hover { background: #fa3448; }
-
-    .secondary {
-      background: transparent;
-      border: 1px solid #555;
-      color: white;
-    }
-
-    section { padding: 75px 0; }
-
-    .section-title {
-      font-size: 27px;
-      font-weight: 800;
-      margin-bottom: 15px;
-    }
-
-    .section-title span { color: #e32636; }
-
-    .description {
-      color: #aaa;
-      font-size: 14px;
-      max-width: 750px;
-    }
-
-    .request {
-      background: #111;
-      border: 1px solid #292929;
-      border-right: 4px solid #e32636;
-      padding: 30px;
-      border-radius: 10px;
-      margin-top: 30px;
-    }
-
-    .request h3 {
-      font-size: 21px;
-      margin-bottom: 15px;
-    }
-
-    .request p {
-      color: #bbb;
-      font-size: 14px;
-    }
-
-    .highlight {
-      color: #ff5665;
-      font-weight: 700;
-    }
-
-    .notice {
-      margin-top: 25px;
-      padding: 18px;
-      background: #181010;
-      border: 1px solid #492126;
-      border-radius: 8px;
-      color: #d5b9bc;
-      font-size: 13px;
-    }
-
-    .statement {
-      text-align: center;
-      padding: 65px 20px;
-      background: linear-gradient(135deg, #260b0e, #10090a);
-      border-top: 1px solid #3c171c;
-      border-bottom: 1px solid #3c171c;
-    }
-
-    .statement h2 {
-      font-size: clamp(23px, 5vw, 37px);
-      font-weight: 900;
-    }
-
-    .statement p {
-      color: #bbb;
-      margin-top: 15px;
-      font-size: 14px;
-    }
-
-    footer {
-      padding: 35px 0;
-      text-align: center;
-      color: #777;
-      font-size: 12px;
-    }
-
-    footer strong { color: #e32636; }
-
-    @media(max-width: 600px) {
-      .hero { min-height: 500px; }
-      section { padding: 55px 0; }
-      .request { padding: 22px; }
-      .nav-label { font-size: 10px; }
-    }
-  </style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:'Vazirmatn',sans-serif;
+background:#090b10;color:#eee;
+line-height:2;
+}
+header{
+padding:22px 8%;
+display:flex;justify-content:space-between;
+align-items:center;border-bottom:1px solid #252833;
+}
+.logo{font-size:19px;font-weight:900;color:#fff}
+.logo span{color:#e04444}
+nav a{color:#aaa;text-decoration:none;margin-right:20px;font-size:13px}
+.hero{
+min-height:570px;padding:90px 8%;
+display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+background:radial-gradient(ellipse at center,#25202a 0%,#090b10 70%);
+}
+.tag{
+border:1px solid #793b3b;color:#ff7373;
+padding:5px 18px;border-radius:30px;font-size:13px;
+}
+.hero h1{font-size:clamp(35px,7vw,72px);font-weight:900;line-height:1.5;margin:20px 0}
+.hero h1 span{color:#ed5555}
+.hero p{max-width:680px;color:#aaa;font-size:16px}
+.date{
+margin:30px 0;background:#b52f35;
+padding:17px 45px;border-radius:12px;
+box-shadow:0 10px 40px #b52f3530;
+}
+.date small{display:block;font-size:15px}
+.date strong{font-size:65px;line-height:1.3}
+.date span{font-size:21px;font-weight:800}
+.btn{
+display:inline-block;padding:13px 28px;
+background:#e04444;color:white;text-decoration:none;
+border-radius:8px;font-weight:700;margin:10px;
+}
+.btn.secondary{background:#20232d;border:1px solid #444}
+section{padding:75px 9%;max-width:1200px;margin:auto}
+.section-title{font-size:30px;font-weight:900;margin-bottom:25px}
+.section-title span{color:#e04444}
+.description{color:#aaa;font-size:16px}
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;margin-top:30px;
+}
+.card{
+background:#12151d;border:1px solid #282d38;
+padding:25px;border-radius:14px;
+}
+.card h3{margin-bottom:12px;color:#ff7777}
+.card p{color:#aaa;font-size:14px}
+.callout{
+background:#151820;border-right:4px solid #e04444;
+padding:25px;margin-top:35px;border-radius:8px;
+}
+.callout h2{font-size:23px;margin-bottom:10px}
+.banner{
+background:linear-gradient(120deg,#751f27,#25151c);
+text-align:center;padding:55px 20px;
+}
+.banner h2{font-size:clamp(27px,5vw,45px);font-weight:900}
+.banner p{color:#e6caca;margin:15px}
+footer{
+text-align:center;padding:35px 15px;
+border-top:1px solid #292d36;color:#777;font-size:13px;
+}
+footer a{color:#ed6666;text-decoration:none}
+@media(max-width:600px){
+header{padding:18px 5%}
+nav{display:none}
+.hero{padding:65px 6%;min-height:500px}
+section{padding:55px 6%}
+.date strong{font-size:55px}
+}
+</style>
 </head>
-
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <div class="logo">صدای <span>دانش‌آموزان</span></div>
-      <div class="nav-label">بیانیه‌ای برای آموزش ایمن‌تر</div>
-    </nav>
-  </div>
+<div class="logo">صدای <span>دانش‌آموزان</span> ایران</div>
+<nav>
+<a href="#about">درباره ما</a>
+<a href="#problems">مشکلات</a>
+<a href="#request">مطالبات</a>
+</nav>
 </header>
 
-<main>
+<div class="hero">
+<div class="tag">بیانیه سراسری دانش‌آموزان و والدین</div>
+<h1>سلامت ما<br><span>قابل چشم‌پوشی نیست</span></h1>
+<p>
+ما دانش‌آموزان و والدین، نسبت به وضعیت گرمایشی مدارس،
+نگرانی‌های ناشی از کمبود گاز و گسترش بیماری‌های فصلی
+در محیط‌های آموزشی خواستار رسیدگی فوری هستیم.
+</p>
 
-  <div class="hero">
-    <div class="container">
-      <span class="tag">بیانیه دانش‌آموزان</span>
+<div class="date">
+<small>تاریخ پیگیری سراسری مطالبات</small>
+<strong>۶</strong>
+<span>دی ماه ۱۴۰۵</span>
+</div>
 
-      <h1>
-        آموزش باید<br>
-        <span>ایمن و مسئولانه</span> باشد
-      </h1>
+<a class="btn" href="#request">مشاهده مطالبات</a>
+<a class="btn secondary" href="https://t.me/DaneshAmozan_IRAN">کانال تلگرام</a>
+</div>
 
-      <p>
-        سلامت دانش‌آموزان نباید در اولویت‌های آموزشی نادیده گرفته شود.
-        شرایط نامناسب کلاس‌ها و نگرانی‌های مربوط به بیماری‌های تنفسی،
-        نیازمند توجه جدی مسئولان آموزش‌وپرورش است.
-      </p>
+<section id="about">
+<h2 class="section-title">صدای <span>ما را بشنوید</span></h2>
+<p class="description">
+مدرسه باید محیطی امن برای آموزش و رشد دانش‌آموزان باشد.
+اما نبود یا ناکافی بودن سیستم گرمایشی در برخی کلاس‌ها،
+نگرانی درباره شرایط گاز و افزایش بیماری‌های فصلی،
+پرسش‌های جدی درباره سلامت دانش‌آموزان ایجاد کرده است.
+</p>
+<div class="callout">
+<h2>آموزش مهم است؛ سلامت مهم‌تر است.</h2>
+<p class="description">
+هیچ دانش‌آموزی نباید میان حضور در کلاس و نگرانی درباره سلامتی خود قرار بگیرد.
+</p>
+</div>
+</section>
 
-      <div class="buttons">
-        <a href="#request" class="btn primary">مشاهده درخواست</a>
-        <button class="btn secondary" onclick="sharePage()">اشتراک‌گذاری</button>
-      </div>
-    </div>
-  </div>
+<section id="problems">
+<h2 class="section-title">نگرانی‌های <span>ما</span></h2>
+<div class="cards">
+<div class="card">
+<h3>۱. سیستم گرمایشی</h3>
+<p>برخی کلاس‌ها از گرمایش مناسب برخوردار نیستند و شرایط سرمای کلاس‌ها نگرانی‌هایی ایجاد کرده است.</p>
+</div>
+<div class="card">
+<h3>۲. وضعیت گاز</h3>
+<p>نگرانی درباره کمبود گاز و تأثیر احتمالی آن بر تأمین گرمایش مدارس وجود دارد.</p>
+</div>
+<div class="card">
+<h3>۳. بیماری‌های فصلی</h3>
+<p>افزایش نگرانی‌ها درباره بیماری‌های واگیردار و ضرورت حفظ سلامت دانش‌آموزان در محیط‌های آموزشی.</p>
+</div>
+</div>
+</section>
 
-  <section id="request">
-    <div class="container">
-      <h2 class="section-title">
-        درخواست <span>برگزاری امتحانات مجازی</span>
-      </h2>
+<section id="request">
+<h2 class="section-title">مطالبات <span>دانش‌آموزان و والدین</span></h2>
+<div class="cards">
+<div class="card">
+<h3>برگزاری مجازی امتحانات</h3>
+<p>در شرایط نامناسب گرمایشی و نگرانی‌های بهداشتی، برگزاری مجازی امتحانات مورد درخواست ماست.</p>
+</div>
+<div class="card">
+<h3>رسیدگی فوری به مدارس</h3>
+<p>بررسی وضعیت سیستم‌های گرمایشی و فراهم کردن محیط آموزشی ایمن و مناسب.</p>
+</div>
+<div class="card">
+<h3>حفظ سلامت دانش‌آموزان</h3>
+<p>توجه جدی به شرایط بهداشتی مدارس و اتخاذ تصمیمات پیشگیرانه متناسب با وضعیت بیماری‌ها.</p>
+</div>
+</div>
+</section>
 
-      <p class="description">
-        در شرایطی که نگرانی‌هایی درباره سلامت دانش‌آموزان وجود دارد،
-        لازم است تصمیم‌گیری درباره شیوه برگزاری امتحانات با توجه به
-        وضعیت بهداشتی و امکانات مدارس انجام شود.
-<br>دانش آموزان و والدین سراسر کشور در تاریخ 6دی ماه به جلوی ساختمان آموزش و پرورش شهر خود اعتراض کنند
-      </p>
-
-      <div class="request">
-        <h3>درخواست دانش‌آموزان</h3>
-
-        <p>
-          ما دانش‌آموزان خواستار بررسی فوری شرایط آموزشی و بهداشتی مدارس
-          و در نظر گرفتن امکان
-          <span class="highlight">برگزاری امتحانات به‌صورت مجازی</span>
-          هستیم.
-        </p>
-
-        <p style="margin-top:15px">
-          همچنین انتظار داریم تا زمان بهبود شرایط، راهکارهایی برای حفظ
-          سلامت دانش‌آموزان، از جمله آموزش غیرحضوری و رسیدگی به وضعیت
-          گرمایش کلاس‌ها، بررسی و اجرا شود.
-        </p>
-
-        <div class="notice">
-          این بیانیه با هدف آگاهی‌رسانی و درخواست رسیدگی مسئولانه
-          تنظیم شده است. تصمیم نهایی درباره شیوه برگزاری امتحانات
-          بر عهده مراجع آموزشی مربوطه است.
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="statement">
-    <div class="container">
-      <h2>
-        سلامت دانش‌آموزان،<br>
-        موضوعی قابل چشم‌پوشی نیست.<br>
-        کانال تلگرام: @DaneshAmozan_IRAN
-      </h2>
-
-      <p>
-        صدای دانش‌آموزان را بشنوید.
-      </p>
-    </div>
-  </div>
-
-</main>
+<div class="banner">
+<h2>۶ دی ماه ۱۴۰۵</h2>
+<p>روز پیگیری سراسری مطالبات دانش‌آموزان و والدین</p>
+<p>با مشارکت آگاهانه، گفت‌وگوی مدنی و انتقال مطالبات به مسئولان آموزش‌وپرورش.</p>
+<a class="btn" href="https://t.me/DaneshAmozan_IRAN">
+پیوستن به کانال اطلاع‌رسانی
+</a>
+</div>
 
 <footer>
-  <div class="container">
-    <p>صدای <strong>دانش‌آموزان</strong> | </p>
-    <p style="margin-top:8px">آگاهی‌رسانی، گفت‌وگو و پیگیری مسالمت‌آمیز</p>
-  </div>
+<p>صدای دانش‌آموزان ایران</p>
+<p>سلامت، امنیت و حق آموزش شایسته</p>
+<p><a href="https://t.me/DaneshAmozan_IRAN">@DaneshAmozan_IRAN</a></p>
+<p>۱۴۰۵ | اطلاع‌رسانی مدنی</p>
 </footer>
-
-<script>
-  function sharePage() {
-    if (navigator.share) {
-      navigator.share({
-        title: 'درخواست برگزاری امتحانات مجازی',
-        text: 'سلامت دانش‌آموزان باید در اولویت باشد.',
-        url: location.href
-      });
-    } else {
-      navigator.clipboard.writeText(location.href);
-      alert('لینک سایت کپی شد.');
-    }
-  }
-</script>
 
 </body>
 </html>
